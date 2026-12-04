@@ -1,0 +1,17 @@
+# PyTorch with CUDA 12.8. On a machine without an NVIDIA GPU, remove the next line to get the CPU build.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+tqdm
+
+# Notebook
+jupyterlab
+ipykernel
+nbconvert
