@@ -1,0 +1,72 @@
+[
+  {
+    "file": "samples/bacterial_spot.jpg",
+    "key": "Tomato___Bacterial_spot",
+    "name": "Bacterial spot",
+    "notebook_prediction": "Tomato___Bacterial_spot",
+    "notebook_confidence": 0.9976
+  },
+  {
+    "file": "samples/early_blight.jpg",
+    "key": "Tomato___Early_blight",
+    "name": "Early blight",
+    "notebook_prediction": "Tomato___Septoria_leaf_spot",
+    "notebook_confidence": 0.6906
+  },
+  {
+    "file": "samples/late_blight.jpg",
+    "key": "Tomato___Late_blight",
+    "name": "Late blight",
+    "notebook_prediction": "Tomato___Late_blight",
+    "notebook_confidence": 1.0
+  },
+  {
+    "file": "samples/leaf_mold.jpg",
+    "key": "Tomato___Leaf_Mold",
+    "name": "Leaf mold",
+    "notebook_prediction": "Tomato___Leaf_Mold",
+    "notebook_confidence": 0.9961
+  },
+  {
+    "file": "samples/septoria_leaf_spot.jpg",
+    "key": "Tomato___Septoria_leaf_spot",
+    "name": "Septoria leaf spot",
+    "notebook_prediction": "Tomato___Septoria_leaf_spot",
+    "notebook_confidence": 0.9999
+  },
+  {
+    "file": "samples/spider_mites.jpg",
+    "key": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "name": "Spider mites",
+    "notebook_prediction": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "notebook_confidence": 0.9999
+  },
+  {
+    "file": "samples/target_spot.jpg",
+    "key": "Tomato___Target_Spot",
+    "name": "Target spot",
+    "notebook_prediction": "Tomato___Target_Spot",
+    "notebook_confidence": 0.9983
+  },
+  {
+    "file": "samples/yellow_leaf_curl_virus.jpg",
+    "key": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "name": "Yellow leaf curl virus",
+    "notebook_prediction": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "notebook_confidence": 0.9999
+  },
+  {
+    "file": "samples/mosaic_virus.jpg",
+    "key": "Tomato___Tomato_mosaic_virus",
+    "name": "Mosaic virus",
+    "notebook_prediction": "Tomato___Tomato_mosaic_virus",
+    "notebook_confidence": 1.0
+  },
+  {
+    "file": "samples/healthy.jpg",
+    "key": "Tomato___healthy",
+    "name": "Healthy",
+    "notebook_prediction": "Tomato___healthy",
+    "notebook_confidence": 1.0
+  }
+]

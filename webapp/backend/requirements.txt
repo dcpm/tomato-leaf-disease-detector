@@ -1,0 +1,9 @@
+# PyTorch with CUDA 12.8 (the CPU build from PyPI also works for inference)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+
+fastapi
+uvicorn[standard]
+python-multipart
+pillow

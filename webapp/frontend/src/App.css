@@ -1,0 +1,378 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* Header */
+.hero {
+  padding: 40px 0 20px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: var(--green-900);
+}
+
+.hero p {
+  margin: 0;
+  max-width: 720px;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Disclaimer */
+.disclaimer {
+  background: var(--amber-100);
+  border: 1px solid #f3d27a;
+  border-left: 6px solid #e0a800;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+}
+
+.disclaimer p {
+  margin: 6px 0;
+}
+
+/* Upload + result side by side */
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+.workspace .card {
+  margin-bottom: 0;
+}
+
+@media (max-width: 820px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Drop zone */
+.dropzone {
+  border: 2px dashed #a5c9a7;
+  border-radius: 12px;
+  background: var(--green-100);
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.dropzone:hover,
+.dropzone.dragging {
+  border-color: var(--green-700);
+  background: #dcefdd;
+}
+
+.dropzone-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.dropzone-hint p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.preview {
+  max-height: 320px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+button.primary,
+button.secondary {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  border: 1px solid var(--green-700);
+}
+
+button.primary {
+  background: var(--green-700);
+  color: #fff;
+}
+
+button.primary:hover:not(:disabled) {
+  background: var(--green-900);
+}
+
+button.primary:disabled {
+  background: #9bb89d;
+  border-color: #9bb89d;
+}
+
+button.secondary {
+  background: #fff;
+  color: var(--green-700);
+}
+
+.error {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--red-100);
+  color: var(--red-700);
+}
+
+/* Sample images */
+.samples {
+  margin-top: 20px;
+}
+
+.samples p {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.sample-row {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 6px;
+}
+
+@media (max-width: 520px) {
+  .sample-row {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.sample {
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  overflow: hidden;
+  background: none;
+  aspect-ratio: 1;
+}
+
+.sample:hover:not(:disabled) {
+  border-color: var(--green-700);
+}
+
+.sample img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Result */
+.result.empty {
+  min-height: 200px;
+}
+
+.result-header h3 {
+  margin: 10px 0 0;
+  font-size: 1.8rem;
+}
+
+.confidence {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.badge-healthy {
+  background: var(--green-100);
+  color: var(--green-900);
+}
+
+.badge-diseased {
+  background: var(--red-100);
+  color: var(--red-700);
+}
+
+.warning {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--amber-100);
+  color: var(--amber-700);
+}
+
+.result h4 {
+  margin: 18px 0 6px;
+}
+
+.bars {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: 170px 1fr 56px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.bar {
+  height: 12px;
+  background: #edf1ed;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--green-700);
+  border-radius: 999px;
+}
+
+.bar-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.details {
+  margin-top: 18px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.details ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* Disease type tags */
+.type {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #eef0ee;
+  color: #3d473d;
+}
+
+.type-fungal {
+  background: #f3e8d9;
+  color: #6d4510;
+}
+
+.type-bacterial {
+  background: #e3ecf8;
+  color: #1d4a85;
+}
+
+.type-viral {
+  background: #f1e4f5;
+  color: #6a2380;
+}
+
+.type-water-mold {
+  background: #ddf1f3;
+  color: #12555d;
+}
+
+.type-pest {
+  background: #fbe4e4;
+  color: #8a1f1f;
+}
+
+.type-healthy {
+  background: var(--green-100);
+  color: var(--green-900);
+}
+
+/* What can this app recognize? */
+.disease-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.disease-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fbfcfb;
+}
+
+.disease-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.disease-card-body {
+  padding: 10px 12px 12px;
+}
+
+.disease-card h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.disease-card p {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.about {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  margin-top: 10px;
+}
+
+.about h2 {
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+
+.about p {
+  margin: 6px 0;
+}

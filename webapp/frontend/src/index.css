@@ -1,0 +1,49 @@
+:root {
+  --green-900: #1b4d22;
+  --green-700: #2e7d32;
+  --green-100: #e8f5e9;
+  --red-700: #c62828;
+  --red-100: #fdecea;
+  --amber-100: #fff8e1;
+  --amber-700: #8a5a00;
+  --text: #1f2a1f;
+  --muted: #5b675b;
+  --border: #dfe6df;
+  --bg: #f6f8f5;
+  --card: #ffffff;
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--green-700);
+  outline-offset: 2px;
+}
