@@ -4,8 +4,9 @@ archive (2)/
 archive (2).zip
 *.zip
 
-# Course material
+# Course material: the assignment PDF and the course documents stay local
 *.pdf
+/docs/
 
 # ML intermediate checkpoints (only the final model is committed)
 ml/artifacts/runs/
